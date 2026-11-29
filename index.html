@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Xea ♡</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- OPENING SCREEN -->
+    <div id="opening">
+        <span class="decoration d1">🌸</span>
+        <span class="decoration d2">🦋</span>
+        <span class="decoration d3">🌷</span>
+        <span class="decoration d4">♡</span>
+
+        <div class="open-card">
+
+            <h1>hi, <span>Xea!</span></h1>
+
+            <p>sana magustuhan mo<br>hahahaha...</p>
+
+            <div class="big-flower">💐</div>
+
+            <div class="run-area">
+                <button id="enterBtn">click me! ♡</button>
+            </div>
+
+            <p id="hint">🎀</p>
+        </div>
+    </div>
+
+
+    <!-- MAIN WEBSITE -->
+    <div id="website">
+
+        <nav>
+            <div class="logo">♡</div>
+            <div class="nav-text">for Xea 🌷</div>
+        </nav>
+
+        <main>
+
+            <!-- HERO -->
+            <section class="hero">
+
+                <div class="hero-flower">🌷</div>
+
+                <h1>hi, <span>Alexa ko</span></h1>
+
+                <p>
+                    at dahil mahilig ka sa flowers,<br>
+                    ginawan kita neto kasi ang cute
+                </p>
+
+                <button class="primary-btn" onclick="scrollToSection('garden')">
+                     ♡
+                </button>
+            </section>
+
+
+            <!-- FLOWER GARDEN -->
+            <section class="section" id="garden">
+                <h2>flowers for u hehe</h2>
+
+                <p class="description">
+                    click mo lang flowers, sunod-sunod 🌸
+                </p>
+
+                <div class="garden-card">
+                    <div class="flowers">
+                        <button class="flower" data-message="alam mo bang ang ganda mo? 🌷">🌷</button>
+                        <button class="flower" data-message="alam mo rin bang cute ka? 🌸">🌸</button>
+                        <button class="flower" data-message="siyempre, alam mo yan hehe 🌻">🌻</button>
+                        <button class="flower" data-message="wag ka na ma-stress 🌼">🌼</button>
+                        <button class="flower" data-message="lagi mong isipin na... 🌺">🌺</button>
+                        <button class="flower" data-message="wala lang hahahahahha izzaprank 💐">💐</button>
+                    </div>
+
+                    <p id="flowerMessage">
+                        hi
+                    </p>
+                </div>
+            </section>
+
+
+            <!-- WATER THE FLOWER -->
+            <section class="section">
+                <h2>diligan mo raw siya</h2>
+
+                <div class="grow-card">
+                    <div id="growingFlower">🌱</div>
+
+                    <p id="growMessage">
+                        kawawa naman walang tubig
+                    </p>
+
+                    <div class="progress-track">
+                        <div id="progress"></div>
+                    </div>
+
+                    <p id="waterCount">watering: 0 / 5</p>
+
+                    <button class="primary-btn" id="waterBtn">
+                        💧 dilig dilig
+                    </button>
+                </div>
+            </section>
+
+
+            <!-- COMPLIMENTS -->
+            <section class="section">
+                <h2>a little reminder ♡</h2>
+
+                <p class="description">
+                    kasi madami ka iniisip minsan
+                </p>
+
+                <div class="compliment-card">
+                    <div class="icon-big">💌</div>
+
+                    <p id="compliment">
+                        you make the world a little brighter just by being in it
+                    </p>
+
+                    <button class="secondary-btn" id="complimentBtn">
+                        another reminder! ✨
+                    </button>
+                </div>
+            </section>
+
+
+            <!-- MOOD CORNER -->
+            <section class="section">
+                <h2>cute lang</h2>
+
+                <div class="mood-card">
+                    <div class="moods">
+                        <button class="mood" data-mood="happy">😊<span>happy</span></button>
+                        <button class="mood" data-mood="tired">😴<span>tired</span></button>
+                        <button class="mood" data-mood="sad">🥺<span>sad</span></button>
+                        <button class="mood" data-mood="stressed">😵‍💫<span>stressed</span></button>
+                    </div>
+
+                    <p id="moodMessage">
+                        ♡
+                    </p>
+                </div>
+            </section>
+
+              <!-- HEART GAME -->
+<section class="section">
+    <h2>laro ka</h2>
+
+
+    <div class="game-card">
+
+        <p id="gameScore">hearts caught: 0 / 5</p>
+
+        <div id="gameArea">
+            <span id="gameHeart">💗</span>
+        </div>
+
+        <p id="gameMessage">good luck!</p>
+
+        <button class="primary-btn" id="startGame">
+            start playing! 🎮
+        </button>
+
+    </div>
+</section>
+
+
+            <!-- FINAL SURPRISE -->
+            <section class="section">
+                <div class="surprise-card">
+                    <div class="icon-big">🎀</div>
+
+                    <h2>last na to</h2>
+
+                    <p class="description">
+                        hangkulette
+                    </p>
+
+                    <button class="primary-btn" id="surpriseBtn">
+                        💗
+                    </button>
+
+                    <div id="surpriseContent">
+                        <div class="bouquet">💐</div>
+
+                        
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                pink kasi favorite mo 
+                <br>
+                🌸
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
