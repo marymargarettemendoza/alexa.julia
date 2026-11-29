@@ -692,21 +692,31 @@ a,
     outline: none;
 }
 
-/* Remove focus outline after tapping */
-button:focus:not(:focus-visible),
-a:focus:not(:focus-visible) {
+/* REMOVE MOBILE BLUE BUTTON HIGHLIGHT */
+
+button,
+.flower,
+.mood {
+    -webkit-tap-highlight-color: transparent !important;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.flower {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none;
     outline: none;
 }
-/* SMOOTH RUNAWAY BUTTON */
 
-#enterBtn {
-    position: absolute;
-    transition: left 0.5s ease, top 0.5s ease, transform 0.3s ease;
-    -webkit-tap-highlight-color: transparent;
-    touch-action: manipulation;
+.flower:active,
+.flower:focus {
+    background: transparent !important;
+    box-shadow: none !important;
+    outline: none !important;
 }
 
-.run-area {
-    position: relative;
-    overflow: hidden;
+.mood:active,
+.mood:focus {
+    -webkit-tap-highlight-color: transparent !important;
 }
