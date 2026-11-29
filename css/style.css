@@ -692,31 +692,31 @@ a,
     outline: none;
 }
 
-/* REMOVE MOBILE BLUE BUTTON HIGHLIGHT */
+/* REMOVE TAP HIGHLIGHT ON PHONES AND TABLETS */
 
-button,
-.flower,
-.mood {
+* {
     -webkit-tap-highlight-color: transparent !important;
-    -webkit-appearance: none;
-    appearance: none;
 }
 
-.flower {
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none;
-    outline: none;
-}
+@media (hover: none) and (pointer: coarse) {
 
-.flower:active,
-.flower:focus {
-    background: transparent !important;
-    box-shadow: none !important;
-    outline: none !important;
-}
+    button,
+    a,
+    input,
+    select,
+    textarea,
+    [role="button"],
+    .flower,
+    .mood {
+        -webkit-tap-highlight-color: transparent !important;
+        outline: none !important;
+    }
 
-.mood:active,
-.mood:focus {
-    -webkit-tap-highlight-color: transparent !important;
+    button:active,
+    a:active,
+    .flower:active,
+    .mood:active {
+        -webkit-tap-highlight-color: transparent !important;
+        outline: none !important;
+    }
 }
