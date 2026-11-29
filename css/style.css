@@ -677,3 +677,36 @@ footer {
         transform: translateY(0) scale(1);
     }
 }
+/* REMOVE BLUE TAP HIGHLIGHT ON MOBILE */
+
+* {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a,
+.flower,
+.mood,
+#gameHeart {
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
+}
+
+/* Remove focus outline after tapping */
+button:focus:not(:focus-visible),
+a:focus:not(:focus-visible) {
+    outline: none;
+}
+/* SMOOTH RUNAWAY BUTTON */
+
+#enterBtn {
+    position: absolute;
+    transition: left 0.5s ease, top 0.5s ease, transform 0.3s ease;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+}
+
+.run-area {
+    position: relative;
+    overflow: hidden;
+}

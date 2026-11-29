@@ -21,11 +21,11 @@ enterBtn.addEventListener("click", function () {
 
     if (attempts <= 3) {
 
-        const maxX = runArea.clientWidth - enterBtn.offsetWidth;
-        const maxY = runArea.clientHeight - enterBtn.offsetHeight;
+        const maxX = Math.max(0, runArea.clientWidth - enterBtn.offsetWidth);
+        const maxY = Math.max(0, runArea.clientHeight - enterBtn.offsetHeight);
 
-        const randomX = Math.random() * Math.max(0, maxX);
-        const randomY = Math.random() * Math.max(0, maxY);
+        const randomX = Math.random() * maxX;
+        const randomY = Math.random() * maxY;
 
         enterBtn.style.left = randomX + "px";
         enterBtn.style.top = randomY + "px";
